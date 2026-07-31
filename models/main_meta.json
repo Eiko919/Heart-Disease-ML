@@ -1,0 +1,9 @@
+{
+  "dataset": "uci",
+  "task_description": "current heart disease diagnosis from diagnostic test results",
+  "model_type": "logistic_regression",
+  "cv_roc_auc": 0.9062013670709324,
+  "test_accuracy": 0.8524590163934426,
+  "test_f1": 0.847457627118644,
+  "test_roc_auc": 0.9383116883116884
+}

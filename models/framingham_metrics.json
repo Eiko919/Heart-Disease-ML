@@ -1,0 +1,9 @@
+{
+  "dataset": "framingham",
+  "task_description": "10-year future CHD risk prediction from risk factors",
+  "model_type": "logistic_regression",
+  "cv_roc_auc": 0.7319510341916421,
+  "test_accuracy": 0.6674528301886793,
+  "test_f1": 0.3472222222222222,
+  "test_roc_auc": 0.6987525740962361
+}

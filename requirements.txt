@@ -1,0 +1,9 @@
+streamlit
+xgboost
+scikit-learn
+numpy
+pandas
+matplotlib
+joblib
+kagglehub
+ucimlrepo
